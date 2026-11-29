@@ -1,12 +1,12 @@
 {
   "wheels": {
-    "flashinfer_cubin-0.7.6-py3-none-any.whl": "af652ea35f7f3d8520112bceb7005681ed188feac38a921fec55e1a31a626da4",
-    "flashinfer_jit_cache-0.7.6-cp39-abi3-manylinux_2_28_aarch64.whl": "b379e584e6bb2c5280eb9234195594ee3b72cc32564dde8ddf022ba89352641e",
-    "flashinfer_jit_cache_sm103a-0.7.6-cp39-abi3-linux_aarch64.whl": "b08741bffd49e7a1ba282dc396428985e1151fa9f3c7d3cb18e3658d0af98a17",
-    "flashinfer_jit_cache_sm120a-0.7.6-cp39-abi3-linux_aarch64.whl": "1cae51cff4f0fec6bc60578f72d1c753f9a1cef3f1a3da49ed76cb65e8bff4c4",
-    "flashinfer_jit_cache_sm121a-0.7.6-cp39-abi3-linux_aarch64.whl": "f5f48d7055ce2f96857b2bab4b4316897a5dfa74ae922a780cb9145348d5afb4",
-    "flashinfer_python-0.7.6-py3-none-any.whl": "831b26bf1a505aa8dafe7c938c8fd6acc957c65fad388e3d5db603abaa5f2cd5",
-    "vllm-0.34.1rc1.dev342+g7fa43ddd8.d20261128.cu130-cp312-cp312-linux_aarch64.whl": "f8f2427e9726b5dafd020135db50977c64c195851845275db7c2059a5556157b"
+    "flashinfer_cubin-0.7.6-py3-none-any.whl": "93eea49c388cef58656a5564f562c1dd1178027a67c6a8d932d01070f4cecd99",
+    "flashinfer_jit_cache-0.7.6-cp39-abi3-manylinux_2_28_aarch64.whl": "345a7b37f3c9849bc98da62cc08346fa621e91cd71df1d644e470a256b1a42fc",
+    "flashinfer_jit_cache_sm103a-0.7.6-cp39-abi3-linux_aarch64.whl": "90e7cf5a3196f359887802f14f2a2450c3ae9edde21e7a465b8fd0e3fc5a7dcf",
+    "flashinfer_jit_cache_sm120a-0.7.6-cp39-abi3-linux_aarch64.whl": "a730a12e552bb4de3c20e3692abb38f13d354f13692842b0a199ce7134ead9a7",
+    "flashinfer_jit_cache_sm121a-0.7.6-cp39-abi3-linux_aarch64.whl": "cebabccdb37597722e33161d30ee726ec7b26536fea9060d8b83ef1d5aff0caa",
+    "flashinfer_python-0.7.6-py3-none-any.whl": "e255d69654e46af597bb086c561974ef0659415e9bb441f7d1a2e97f660fa739",
+    "vllm-0.34.1rc1.dev358+g65ab36aad.d20261129.cu130-cp312-cp312-linux_aarch64.whl": "210e3c966b24b9d9bf5f48e84e101d08476e43a59c8a3f33605b618370859a69"
   },
-  "last_tag": "2026112802"
+  "last_tag": "2026112902"
 }
