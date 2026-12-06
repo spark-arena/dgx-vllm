@@ -1,47 +1,5 @@
 [
   {
-    "tag": "2026102601",
-    "variant": "nightly-tf5",
-    "image_digest": "sha256:cc47adc1b210066dca421bdcd7ca6f16680b6579533f348c0d8c072da194cf98",
-    "source_image": "docker.io/eugr/spark-vllm",
-    "source_digest": "sha256:431593a0a7064bd41d9b2720ca5d00185540ce0fdf1e893adf85af9c07dc7175",
-    "source_tag": "nightly-20261016",
-    "repo_commit": "4709188da2921c89b12ae1231a6e712c6ab536e9",
-    "vllm_hash": "1ac942555c3741ec0861af2468ed5d7fa658d343",
-    "vllm_version": "0.32.0rc1.dev301+g1ac942555.d20261016",
-    "flashinfer_hash": "7cf7517ac0ffaf25634fa4647c036ae6a0e72df2",
-    "build_flags": "",
-    "pushed_at": "2026-10-26T20:11:45Z"
-  },
-  {
-    "tag": "2026102601",
-    "variant": "nightly",
-    "image_digest": "sha256:cc47adc1b210066dca421bdcd7ca6f16680b6579533f348c0d8c072da194cf98",
-    "source_image": "docker.io/eugr/spark-vllm",
-    "source_digest": "sha256:431593a0a7064bd41d9b2720ca5d00185540ce0fdf1e893adf85af9c07dc7175",
-    "source_tag": "nightly-20261016",
-    "repo_commit": "4709188da2921c89b12ae1231a6e712c6ab536e9",
-    "vllm_hash": "1ac942555c3741ec0861af2468ed5d7fa658d343",
-    "vllm_version": "0.32.0rc1.dev301+g1ac942555.d20261016",
-    "flashinfer_hash": "7cf7517ac0ffaf25634fa4647c036ae6a0e72df2",
-    "build_flags": "",
-    "pushed_at": "2026-10-26T20:11:45Z"
-  },
-  {
-    "tag": "2026102602",
-    "variant": "nightly-b12x",
-    "image_digest": "sha256:18210101b946bf84cf32b4076c6098e9525b79cfa51d8c2a8007640dffeed68a",
-    "source_image": "docker.io/eugr/spark-vllm-b12x",
-    "source_digest": "sha256:57c24fc397c66d4d28a7d0d5f1d792934fd01a70f4574cff6315fb7bc329d5cb",
-    "source_tag": "nightly-20261026",
-    "repo_commit": "b62168ed4eb5dd8d788274e7a1677e7ce271bf5b",
-    "vllm_hash": "8244d1c44348ae8a5bbfc9f1b607021652283ed4",
-    "vllm_version": "0.1.dev21830+g8244d1c44.d20261026",
-    "flashinfer_hash": "9b9ed3bb703a8d2ec6d212ea0a80164552b9eb57",
-    "build_flags": "",
-    "pushed_at": "2026-10-27T00:05:59Z"
-  },
-  {
     "tag": "2026102602",
     "variant": "nightly-tf5",
     "image_digest": "sha256:cc47adc1b210066dca421bdcd7ca6f16680b6579533f348c0d8c072da194cf98",
@@ -1398,5 +1356,47 @@
     "flashinfer_hash": "04bd56d64792d243295705d459bbccc808baf235",
     "build_flags": "",
     "pushed_at": "2026-12-05T11:07:19Z"
+  },
+  {
+    "tag": "2026120601",
+    "variant": "nightly-b12x",
+    "image_digest": "sha256:3565cf53b9b91b95ff70763973334ac12fce8f88ffd50a4f09186c5008384cc3",
+    "source_image": "docker.io/eugr/spark-vllm-b12x",
+    "source_digest": "sha256:19ab778dd57f019c44caf5df91a671cf688923d1ca9fa8ce92be0c9acb46d215",
+    "source_tag": "nightly-20261102",
+    "repo_commit": "b7f6b4cd4d85c655c5102eeb579f6de6a5bfe3d3",
+    "vllm_hash": "8244d1c44348ae8a5bbfc9f1b607021652283ed4",
+    "vllm_version": "0.1.dev21830+g8244d1c44.d20261102",
+    "flashinfer_hash": "9873d7a33f91aeb14c83286552e1f3d84efa2c2e",
+    "build_flags": "",
+    "pushed_at": "2026-12-06T18:10:06Z"
+  },
+  {
+    "tag": "2026120601",
+    "variant": "nightly-tf5",
+    "image_digest": "sha256:44eda570a14fc8436b451897737aecd342c6f045b29841f48a5cdb8bf82eaba3",
+    "source_image": "docker.io/eugr/spark-vllm",
+    "source_digest": "sha256:3c79ad4da1cebd1c6d15774979111b1e241201d8185a26ff4b1edf05e1133ef7",
+    "source_tag": "nightly-20261202",
+    "repo_commit": "a169da5e06f9bb321be942f59bc699302a1b849e",
+    "vllm_hash": "df2accab4cf7e5209d6c9851172fbaca0ebdcfcb",
+    "vllm_version": "0.35.0rc1.dev58+gdf2accab4.d20261202.cu130",
+    "flashinfer_hash": "04bd56d64792d243295705d459bbccc808baf235",
+    "build_flags": "",
+    "pushed_at": "2026-12-06T18:11:35Z"
+  },
+  {
+    "tag": "2026120601",
+    "variant": "nightly",
+    "image_digest": "sha256:44eda570a14fc8436b451897737aecd342c6f045b29841f48a5cdb8bf82eaba3",
+    "source_image": "docker.io/eugr/spark-vllm",
+    "source_digest": "sha256:3c79ad4da1cebd1c6d15774979111b1e241201d8185a26ff4b1edf05e1133ef7",
+    "source_tag": "nightly-20261202",
+    "repo_commit": "a169da5e06f9bb321be942f59bc699302a1b849e",
+    "vllm_hash": "df2accab4cf7e5209d6c9851172fbaca0ebdcfcb",
+    "vllm_version": "0.35.0rc1.dev58+gdf2accab4.d20261202.cu130",
+    "flashinfer_hash": "04bd56d64792d243295705d459bbccc808baf235",
+    "build_flags": "",
+    "pushed_at": "2026-12-06T18:11:35Z"
   }
 ]
