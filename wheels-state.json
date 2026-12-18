@@ -1,12 +1,6 @@
 {
   "wheels": {
-    "flashinfer_cubin-0.7.8-py3-none-any.whl": "503b475d2f6ce64669bb37c050940ccb3a802cfe25dc7e84cab385d1526ec6af",
-    "flashinfer_jit_cache-0.7.8-cp39-abi3-manylinux_2_28_aarch64.whl": "e5287745b9228d397bf7ddde7f858f96dbdee6f4994c777cacb1e86a37f458b4",
-    "flashinfer_jit_cache_sm103a-0.7.8-cp39-abi3-linux_aarch64.whl": "9b5cb42541306052e71b23ce3334e9499645bb97789aea13efdbac7cd4e8acc8",
-    "flashinfer_jit_cache_sm120a-0.7.8-cp39-abi3-linux_aarch64.whl": "64bdd605332a2082a3bce5c480af19157ed16e1f272ed9643b3cfbe4956497a8",
-    "flashinfer_jit_cache_sm121a-0.7.8-cp39-abi3-linux_aarch64.whl": "0321f03f81d1bc85560e9a283fe589f5552b90c128b76fcca9b12d2c3d670238",
-    "flashinfer_python-0.7.8-py3-none-any.whl": "111640aff8f3ca4b097f57acff4e79ddcf229c683f6f012c56bf1c725306adb0",
-    "vllm-0.35.0rc1.dev845+g465cfbe6c.d20261211.cu130-cp312-cp312-linux_aarch64.whl": "123dcefc7a5e7fc42ac9e54af8bef41f4f8850159a083b4924ff1f653e732061"
+    "vllm-0.36.0rc1.dev393+gaa293cdb1.d20261218.cu130-cp312-cp312-linux_aarch64.whl": "b590dae580573929a02a96b577a35fe89fc95d0a5ea22ddb651647d743496645"
   },
-  "last_tag": "2026121102"
+  "last_tag": "2026121803"
 }
